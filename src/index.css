@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-hero: "Playfair Display", Georgia, serif;
+  --font-hero-body: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #18181b;
+    background-color: #fafafa;
+  }
+
+  html.dark {
+    color: #f4f4f5;
+    background-color: #0b0b0e;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-hero {
+    font-family: var(--font-hero);
+  }
+
+  .font-hero-body {
+    font-family: var(--font-hero-body);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 36s linear infinite;
+}
+
+/* 21st.dev signature top atmospheric lavender-cobalt aura over crisp alabaster canvas */
+.canvas-21st-aura {
+  background-color: #fafafa;
+  background-image:
+    radial-gradient(ellipse 85% 42% at 50% -6%, rgba(79, 118, 255, 0.16), rgba(199, 210, 254, 0.22) 48%, transparent 78%),
+    radial-gradient(circle at 82% 8%, rgba(165, 180, 252, 0.18), transparent 46%),
+    radial-gradient(rgba(24, 24, 27, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+  background-repeat: no-repeat, no-repeat, repeat;
+}
+
+html.dark .canvas-21st-aura {
+  background-color: #0b0b0e;
+  background-image:
+    radial-gradient(ellipse 85% 42% at 50% -8%, rgba(37, 99, 235, 0.18), rgba(59, 130, 246, 0.06) 52%, transparent 78%),
+    radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px;
+  background-repeat: no-repeat, repeat;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
