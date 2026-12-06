@@ -58,8 +58,8 @@ export const PROFILE = {
     tagline: 'Make the Impossible Possible',
     description:
       'Engineering partner supporting full-cycle web, mobile, and applied AI software delivery for regional and international clients.',
-    url: 'https://www.jssoftsolutions.live/',
-    secondaryUrl: 'https://www.jssoftsolutions.netlify.app',
+    url: 'https://jssoftsolutions.netlify.app/',
+    secondaryUrl: 'https://jssoftsolutions.netlify.app/',
   },
 };
 
