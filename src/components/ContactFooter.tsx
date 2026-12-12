@@ -45,6 +45,7 @@ export function ContactFooter({ onNavigate }: ContactFooterProps) {
             <motion.button
               key={item.route}
               type="button"
+              data-silk-anchor
               whileHover={{ y: -1 }}
               whileTap={{ scale: 0.96 }}
               onClick={() => onNavigate(item.route)}
@@ -60,6 +61,7 @@ export function ContactFooter({ onNavigate }: ContactFooterProps) {
             Partnered with{' '}
             <a
               href={PROFILE.partner.secondaryUrl}
+              data-silk-anchor
               target="_blank"
               rel="noopener noreferrer"
               className="text-zinc-800 dark:text-zinc-200 underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 hover:text-[#2563EB] dark:hover:text-white"

@@ -85,6 +85,7 @@ export function Navbar({
           {/* Zone 1: Cursive Signature Brand Logo */}
           <motion.a
             href="#top"
+            data-silk-anchor
             aria-label={`${PROFILE.shortName} home`}
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.97 }}
@@ -124,6 +125,7 @@ export function Navbar({
                 <motion.button
                   key={item.route}
                   type="button"
+                  data-silk-anchor
                   whileTap={{ scale: 0.96 }}
                   onMouseEnter={() => setHoveredRoute(item.route)}
                   onFocus={() => setHoveredRoute(item.route)}
@@ -211,6 +213,7 @@ export function Navbar({
 
             <motion.button
               type="button"
+              data-silk-anchor
               whileHover={{ scale: 1.03, y: -1 }}
               whileTap={{ scale: 0.96 }}
               transition={{ duration: 0.14, ease: EASE_OUT_EXPO }}

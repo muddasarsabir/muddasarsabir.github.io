@@ -10,6 +10,7 @@ import { IdeasView } from './components/IdeasView';
 import { Navbar } from './components/Navbar';
 import { ProjectsSection } from './components/ProjectsSection';
 import { ResumeModal } from './components/ResumeModal';
+import SilkSpiderCursor from './components/ui/silk-spider-cursor';
 import type { ActiveRoute } from './types/portfolio';
 
 const VIEW_TRANSITION = {
@@ -22,6 +23,17 @@ export default function App() {
   const [resumeOpen, setResumeOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [theme, setTheme] = useState<'light' | 'dark'>('dark');
+  const [spiderSize, setSpiderSize] = useState<number>(() =>
+    typeof window !== 'undefined' && window.innerWidth < 768 ? 125 : 180,
+  );
+
+  useEffect(() => {
+    const onResize = () => {
+      setSpiderSize(window.innerWidth < 768 ? 125 : 180);
+    };
+    window.addEventListener('resize', onResize, { passive: true });
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', theme === 'dark');
@@ -110,6 +122,20 @@ export default function App() {
           onClose={() => setSearchOpen(false)}
           onNavigate={handleNavigate}
           onOpenResume={() => setResumeOpen(true)}
+        />
+
+        <SilkSpiderCursor
+          size={spiderSize}
+          silkColor={
+            theme === 'dark'
+              ? 'rgba(226, 232, 240, 0.78)'
+              : 'rgba(51, 65, 85, 0.52)'
+          }
+          bounceColor={theme === 'dark' ? '#1e3a8a' : '#dbeafe'}
+          shadowColor={theme === 'dark' ? '#020617' : '#334155'}
+          seedWebs={6}
+          maxThreads={80}
+          zIndex={45}
         />
       </div>
     </MotionConfig>

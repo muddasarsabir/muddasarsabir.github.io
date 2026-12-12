@@ -50,7 +50,10 @@ export function CapabilitiesAndJourney({ onBackHome }: CapabilitiesAndJourneyPro
             <p className="text-xs font-semibold tracking-wide text-[#2563EB] dark:text-[#60A5FA]">
               About &amp; Services
             </p>
-            <h1 className="font-display text-3xl font-bold tracking-tight text-zinc-950 dark:text-white sm:text-4xl text-balance">
+            <h1
+              data-silk-anchor
+              className="font-display text-3xl font-bold tracking-tight text-zinc-950 dark:text-white sm:text-4xl text-balance"
+            >
               From Research Notebooks to Resilient Production
             </h1>
             <p className="text-sm sm:text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
@@ -66,6 +69,7 @@ export function CapabilitiesAndJourney({ onBackHome }: CapabilitiesAndJourneyPro
           {SERVICES.map((service, index) => (
             <motion.div
               key={service.index}
+              data-silk-anchor
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.22, delay: index * 0.04, ease: EASE_OUT_EXPO }}
@@ -350,6 +354,7 @@ export function CapabilitiesAndJourney({ onBackHome }: CapabilitiesAndJourneyPro
             {FREELANCE_PLATFORMS.map((profile, idx) => (
               <motion.a
                 key={profile.id}
+                data-silk-anchor
                 initial={{ opacity: 0, y: 12 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.08 }}
@@ -384,6 +389,7 @@ export function CapabilitiesAndJourney({ onBackHome }: CapabilitiesAndJourneyPro
 
           {/* Partner Spotlight */}
           <motion.div
+            data-silk-anchor
             initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.08 }}

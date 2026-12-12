@@ -111,6 +111,7 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
         <div className="grid grid-cols-1 gap-3 lg:grid-cols-12">
           {/* Top-Left Hero Profile Bento Tile */}
           <motion.div
+            data-silk-anchor
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.22, delay: 0.04, ease: EASE_OUT_EXPO }}
@@ -273,6 +274,7 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
           <div className="lg:col-span-6 flex flex-col gap-3">
             {/* Scrolling Stack Marquee Bar */}
             <motion.div
+              data-silk-anchor
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.22, delay: 0.06, ease: EASE_OUT_EXPO }}
@@ -304,6 +306,7 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
               {/* Tile A: Credentials / Signature Logo -> Opens About View */}
               <motion.button
                 type="button"
+                data-silk-anchor
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.22, delay: 0.08, ease: EASE_OUT_EXPO }}
@@ -336,6 +339,7 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
               {/* Tile B: Showcase / Projects -> Opens Projects View */}
               <motion.button
                 type="button"
+                data-silk-anchor
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.22, delay: 0.1, ease: EASE_OUT_EXPO }}
@@ -459,6 +463,7 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
           {/* Blogs Tile */}
           <motion.button
             type="button"
+            data-silk-anchor
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.22, delay: 0.11, ease: EASE_OUT_EXPO }}
@@ -537,6 +542,7 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
           {/* Center Highlight Card: Ideas & Applied AI Lab */}
           <motion.button
             type="button"
+            data-silk-anchor
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.22, delay: 0.13, ease: EASE_OUT_EXPO }}
@@ -582,6 +588,7 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
 
           {/* Social Profiles Tile */}
           <motion.div
+            data-silk-anchor
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.22, delay: 0.15, ease: EASE_OUT_EXPO }}
@@ -659,6 +666,7 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
             className="lg:col-span-6 grid grid-cols-1 gap-3 rounded-[20px] border border-zinc-200/80 dark:border-white/[0.08] bg-white dark:bg-[#19191E] p-3.5 shadow-[0_2px_10px_-4px_rgba(15,23,42,0.05)] dark:shadow-none sm:grid-cols-3"
           >
             <motion.div
+              data-silk-anchor
               whileHover={{ y: -2 }}
               transition={{ duration: 0.15 }}
               className="flex flex-col items-center justify-center rounded-xl border border-zinc-200/60 dark:border-white/[0.05] bg-zinc-50/80 dark:bg-white/[0.03] px-3 py-3 text-center transition-colors hover:border-zinc-300 dark:hover:border-white/15"
@@ -673,6 +681,7 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
 
             <motion.a
               href="https://www.youtube.com/@muddasarsabir"
+              data-silk-anchor
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Muhammad Muddasar Sabir YouTube channel (@muddasarsabir)"
@@ -699,6 +708,7 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
             </motion.a>
 
             <motion.div
+              data-silk-anchor
               whileHover={{ y: -2 }}
               transition={{ duration: 0.15 }}
               className="flex flex-col items-center justify-center rounded-xl border border-zinc-200/60 dark:border-white/[0.05] bg-zinc-50/80 dark:bg-white/[0.03] px-3 py-3 text-center transition-colors hover:border-zinc-300 dark:hover:border-white/15"
@@ -714,6 +724,7 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
 
           <motion.button
             type="button"
+            data-silk-anchor
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.22, delay: 0.18, ease: EASE_OUT_EXPO }}

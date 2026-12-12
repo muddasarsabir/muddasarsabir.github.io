@@ -84,6 +84,7 @@ export function ContactView({ onBackHome }: ContactViewProps) {
       <div className="mt-6 grid grid-cols-1 gap-8 lg:grid-cols-12">
         {/* Left column: Direct Details & Socials with large background portrait */}
         <motion.div
+          data-silk-anchor
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.24, ease: EASE_OUT_EXPO }}
@@ -196,7 +197,10 @@ export function ContactView({ onBackHome }: ContactViewProps) {
           transition={{ duration: 0.24, delay: 0.05, ease: EASE_OUT_EXPO }}
           className="lg:col-span-7"
         >
-          <div className="h-full rounded-[24px] border border-zinc-200/80 dark:border-white/[0.08] bg-white dark:bg-[#19191E] p-6 sm:p-8 shadow-[0_2px_12px_-4px_rgba(15,23,42,0.05)] dark:shadow-none">
+          <div
+            data-silk-anchor
+            className="h-full rounded-[24px] border border-zinc-200/80 dark:border-white/[0.08] bg-white dark:bg-[#19191E] p-6 sm:p-8 shadow-[0_2px_12px_-4px_rgba(15,23,42,0.05)] dark:shadow-none"
+          >
             <h2 className="font-display text-xl font-bold text-zinc-950 dark:text-white">
               Send a Direct Inquiry
             </h2>

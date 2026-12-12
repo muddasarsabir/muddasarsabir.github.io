@@ -152,6 +152,7 @@ export function BlogsView({ onBackHome }: BlogsViewProps) {
             {visiblePosts.map((post, idx) => (
               <motion.article
                 key={post.id}
+                data-silk-anchor
                 layout
                 initial={{ opacity: 0, y: 12, scale: 0.985 }}
                 animate={{ opacity: 1, y: 0, scale: 1 }}

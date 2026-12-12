@@ -67,7 +67,10 @@ export function ProjectsSection({ onBackHome }: ProjectsSectionProps) {
           <p className="text-xs font-semibold tracking-wide text-[#2563EB] dark:text-[#60A5FA]">
             Selected Engineering Work
           </p>
-          <h1 className="font-display text-3xl font-bold tracking-tight text-zinc-950 dark:text-white sm:text-4xl text-balance">
+          <h1
+            data-silk-anchor
+            className="font-display text-3xl font-bold tracking-tight text-zinc-950 dark:text-white sm:text-4xl text-balance"
+          >
             Applied AI &amp; Production Systems
           </h1>
           <p className="text-sm sm:text-base leading-relaxed text-zinc-600 dark:text-zinc-400">
@@ -123,6 +126,7 @@ export function ProjectsSection({ onBackHome }: ProjectsSectionProps) {
             return (
               <motion.article
                 key={project.id}
+                data-silk-anchor
                 layout
                 initial={{ opacity: 0, y: 12, scale: 0.985 }}
                 animate={{ opacity: 1, y: 0, scale: 1 }}
