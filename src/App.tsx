@@ -24,12 +24,12 @@ export default function App() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [theme, setTheme] = useState<'light' | 'dark'>('dark');
   const [spiderSize, setSpiderSize] = useState<number>(() =>
-    typeof window !== 'undefined' && window.innerWidth < 768 ? 72 : 100,
+    typeof window !== 'undefined' && window.innerWidth < 768 ? 44 : 56,
   );
 
   useEffect(() => {
     const onResize = () => {
-      setSpiderSize(window.innerWidth < 768 ? 72 : 100);
+      setSpiderSize(window.innerWidth < 768 ? 44 : 56);
     };
     window.addEventListener('resize', onResize, { passive: true });
     return () => window.removeEventListener('resize', onResize);

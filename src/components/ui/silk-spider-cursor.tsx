@@ -1402,7 +1402,7 @@ export default function SilkSpiderCursor({
       }
 
       if (sp.mode === "walk" || sp.mode === "hunt") {
-        const maxV = S * 2.7
+        const maxV = Math.max(220, S * 2.7)
         const stop = sp.mode === "hunt" ? S * 0.32 : 4
         let want = Math.min(maxV, Math.max(0, dist - stop) * 3.2)
         const head = Math.atan2(dy, dx)
